@@ -1,0 +1,9 @@
+.git
+**/.vs
+**/bin
+**/obj
+**/*.user
+**/*.pubxml.user
+**/.env
+**/.env.*
+**/appsettings.Local.json
